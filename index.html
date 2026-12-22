@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of a first-year Computer Science student at Brunel.">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="header">
+    <a class="header__name" href="index.html">Your Name</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="hero__title">I build software that solves real problems.</h1>
+      <p>First-year Computer Science student at Brunel, looking for a software engineering or quantitative development internship.</p>
+      <a class="button" href="#projects">See my projects</a>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p>I study BSc Computer Science with a Placement Year. I work with Java, Python, SQL, JavaScript and Git.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/dscam.webp" width="600" height="400" alt="Placeholder for a DScam screenshot">
+          <h3>DScam</h3>
+          <p>A Java web app that helps students detect scams, using a machine learning model and the Gemini API.</p>
+          <a href="https://github.com/RShah033/DScam">View DScam code</a>
+        </article>
+        <article class="card">
+          <img src="images/durhack.webp" width="600" height="400" alt="Placeholder for a sentiment analysis screenshot">
+          <h3>Fintech sentiment analysis</h3>
+          <p>A DurHack 2021 project that won Best UX.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:you@example.com">you@example.com</a></p>
+  </footer>
+</body>
+</html>

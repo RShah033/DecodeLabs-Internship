@@ -1,0 +1,38 @@
+/* 1. Colours and fonts */
+:root {
+  color-scheme: light;
+  --paper: #f4f7f6;
+  --surface: #ffffff;
+  --ink: #14213d;
+  --accent: #0b625d;
+  --on-accent: #ffffff;
+  --heading: "Bricolage Grotesque", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --paper: #101a2b; --surface: #19263c; --ink: #edf2f7; --accent: #72d5c9; --on-accent: #101a2b; }
+}
+
+/* 2. Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.6 "Source Sans 3", sans-serif; }
+h1, h2, h3 { font-family: var(--heading); line-height: 1.15; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; }
+
+/* 3. Page layout (Grid) */
+.page { display: grid; grid-template-columns: 1fr min(64rem, 100% - 2rem) 1fr; }
+.page > * { grid-column: 2; }
+
+/* 4. Components (Flexbox for header and nav) */
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.25rem; }
+.header__name { font-weight: 600; }
+.nav { display: flex; gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.hero { padding-block: 5rem; border-bottom: 4px solid var(--accent); }
+.hero__title { max-width: 14ch; margin: 0 0 1rem; font-size: clamp(2.5rem, 8vw, 5rem); }
+.hero p { max-width: 36rem; }
+.button { display: inline-block; padding: 0.75rem 1.25rem; border-radius: 4px; background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.section { padding-block: 3rem 1rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; }
+.card { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem; background: var(--surface); border-radius: 8px; }
+.footer { padding-block: 2rem; }
