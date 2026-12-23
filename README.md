@@ -5,8 +5,8 @@ A website that has been designed using HTML and CSS, showcasing myself and some 
 |---|---|
 | index.html | Content and structure |
 | styles.css | All styling |
-| images/dscam.webp | Placeholder image for the DScam card |
-| images/durhack.webp | Placeholder image for the DurHack card |
+| images/DScam | Placeholder image for the DScam card |
+| images/DurHack | Placeholder image for the DurHack card |
 | README.md | This guide |
 
 ## How to run it
