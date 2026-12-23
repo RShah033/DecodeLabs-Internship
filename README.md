@@ -1,4 +1,5 @@
 # Portfolio: DecodeLabs Project 1
+A website that has been designed using HTML and CSS, showcasing myself and some of the projects that I have created in the past.
 
 | File | What it is for |
 |---|---|
@@ -8,13 +9,9 @@
 | images/durhack.webp | Placeholder image for the DurHack card |
 | README.md | This guide |
 
-## Run it
+## How to run it
 Keep the folder structure and open index.html in a browser.
 
 ## Sitemap
 One page: Home (top), About, Projects, Contact.
 
-## Before submitting
-- Replace "Your Name" and the email address.
-- Check the project descriptions and replace the placeholder images and their alt text.
-- Run the W3C validator and Lighthouse.
